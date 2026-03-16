@@ -1,0 +1,5 @@
+# nftables
+
+`nftables` is a frameworks that arrised in the last years to replace `iptables` on Linux when it comes to set up firewall rules. And I mean, having a solid firewall was a must since just having ports open to whatever might come from the depts of the internet was not a wise choice I recon
+
+From my experience with them, `nftables` are supper easy to configure, but also to understand what's going on in their configuration since their format is pretty human-readable, so they were an obvious choice for me. In the [/configs](/infra/nftables/configs/) folder you can check out my running  firewall configuration with some anotations there. Ah and forgot to mention, but I set up `nftables` to work hand-to-hand with `fail2ban` so that any IP banning actions taken by the latter will be applied at the firewall level automatically 
