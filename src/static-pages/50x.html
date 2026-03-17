@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Server Error</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: hsl(30, 20%, 96%);
+      color: hsl(20, 14%, 10%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 1rem;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid hsl(30, 10%, 85%);
+      border-radius: 0.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+      padding: 2.5rem 2rem;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: hsl(20, 10%, 55%);
+    }
+
+    .icons svg {
+      width: 28px;
+      height: 28px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .code {
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: hsl(20, 14%, 10%);
+      line-height: 1;
+    }
+
+    .content { display: flex; flex-direction: column; gap: 0.5rem; }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: hsl(20, 14%, 10%);
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: hsl(20, 10%, 45%);
+    }
+
+    p em {
+      font-style: italic;
+      font-weight: 500;
+      color: hsl(20, 14%, 10%);
+    }
+
+    footer {
+      font-size: 0.7rem;
+      color: hsl(20, 10%, 65%);
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icons">
+      <!-- lucide: server-crash -->
+      <svg viewBox="0 0 24 24"><path d="M6 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M6 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-2"/><path d="M6 6h.01"/><path d="M6 18h.01"/><path d="m13 6-4 6h6l-4 6"/></svg>
+      <!-- lucide: coffee -->
+      <svg viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+    </div>
+
+    <div class="code">5xx</div>
+
+    <div class="content">
+      <h1>Something Went Wrong</h1>
+      <p>
+        We're on it — step away for a <em>Cimbalino</em> and check back in a moment.
+      </p>
+    </div>
+
+    <footer>cimbalino · an espresso, Porto dialect</footer>
+  </div>
+</body>
+</html>
